@@ -387,29 +387,7 @@ The proposed design can be extended through the following improvements:
 7. Evaluate additional performance metrics such as latency distribution and buffer utilisation.
 8. Implement the design on an FPGA development board for hardware verification.
 
-## 13. Project Contributors
-
-| S. No. | Contributor | Registration Number |
-|---|---|---|
-| 1 | Shivansh Misra | RA2411004010164 |
-| 2 | Omkar Warkad | RA2411004010175 |
-| 3 | Arpita Choudhury | RA2411004010177 |
-
-### Project Guide
-
-**Dr. Souvik Mandal**  
-Assistant Professor
-
-### Institution
-
-Department of Electronics and Communication Engineering  
-SRM Institute of Science and Technology  
-Kattankulathur, Tamil Nadu, India
-
-**Project Type:** VLSI Design Mini Project  
-**Submission Period:** November 2026
-
-## 14. References
+## 13. References
 
 1. W. J. Dally and B. Towles, *Principles and Practices of Interconnection Networks*, Morgan Kaufmann, 2004.
 2. Y. Zhang and L. N. Bhuyan, "Deficit Round-Robin Scheduling for Input-Queued Switches," IEEE Journal on Selected Areas in Communications, vol. 21, no. 4, 2003.
